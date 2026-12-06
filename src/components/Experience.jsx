@@ -3,9 +3,9 @@
 function Experience() {
   const experiences = [
     {
-      period: "2025 – 2026",
+      period: "2025 – TillDate",
       role: "Web Designer",
-      company: "Sabinos",
+      company: "Remotely",
       description:
         "Designed and developed websites with attention to layout, visual presentation and user experience."
     },

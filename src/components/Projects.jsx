@@ -1,4 +1,10 @@
 
+import eventSphereImage from "../assets/projects/eventsphere.png.jpg";
+import maxwellWorldTech from "../assets/projects/maxwelltech.png.jpg";
+import daveinnovateltd from "../assets/projects/daveinnovateltd.jpg";
+import bibleHub from "../assets/projects/bibleHub.png.jpg";
+
+
 
 function Projects() {
   const projects = [
@@ -6,6 +12,8 @@ function Projects() {
       number: "01",
       name: "Maxwell WorldTech",
       category: "Business Website",
+      image: maxwellWorldTech,
+      link: "https://maxwelworldtech.netlify.app/",
       description:
         "A professional business website designed to present services, communicate brand identity and connect with potential clients.",
       technologies: ["HTML", "CSS", "JavaScript"]
@@ -14,6 +22,7 @@ function Projects() {
       number: "02",
       name: "Bible Knowledge Hub",
       category: "Educational Web Application",
+      image: bibleHub,
       description:
         "An interactive Bible examination platform designed to help users study Scripture through chapter-based quizzes and assessments.",
       technologies: ["HTML", "CSS", "JavaScript"]
@@ -22,8 +31,20 @@ function Projects() {
       number: "03",
       name: "Solar & Inverter Website",
       category: "Corporate Website",
+      image: daveinnovateltd,
+      link: "https://daveinnovateltd.netlify.app/#contact",
       description:
         "A modern business website designed to showcase solar energy solutions, company services and completed projects.",
+      technologies: ["HTML", "CSS", "JavaScript"]
+    },
+    {
+      number: "04",
+      name: "Event Management and Ticket Booking System",
+      category: "Event Management Website",
+      image: eventSphereImage,
+      link: "https://maxeventsphere.netlify.app/",
+      description:
+        "Event discovery, ticket booking and event management platform.",
       technologies: ["HTML", "CSS", "JavaScript"]
     }
   ];
@@ -47,7 +68,21 @@ function Projects() {
             <article className="project-card" key={project.number}>
 
               <div className="project-preview">
+                <a 
+                href={project.link}
+                className="project-preview"
+                target="_blank"
+                rel="noopener noreferrer"
+                arial-label ={`Visit ${project.name}`}
+                >
+                {project.image && (
+                  <img
+                    src={project.image}
+                    alt={`${project.name} preview`}
+                    />
+                )}
                 <span>{project.number}</span>
+                </a> 
               </div>
 
               <div className="project-details">

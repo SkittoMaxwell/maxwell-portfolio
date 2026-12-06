@@ -1,5 +1,6 @@
 
 import { useState } from "react";
+import logoImage from "../assets/logo.jpeg";
 
 function Navbar({ darkMode, onToggleTheme }) {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -11,7 +12,9 @@ function Navbar({ darkMode, onToggleTheme }) {
   return (
     <nav className="navbar">
       <div className="logo">
-        MAXWELL<span>WORLDTECH</span>
+       <a href="#home">
+          <img src={logoImage} alt="Maxwell WorldTech" />
+       </a>
       </div>
 
       <button

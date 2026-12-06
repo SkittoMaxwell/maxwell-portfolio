@@ -1,4 +1,6 @@
 
+import SkittoImage from '../assets/SKITTO.jpg';
+
 function About() {
   return (
     <section className="about" id="about">
@@ -14,7 +16,7 @@ function About() {
           {/* PROFILE IMAGE */}
           <div className="about-image">
             <img
-              src="/images/profile.jpg"
+              src={SkittoImage}
               alt="A. A. Skitto Maxwell"
             />
           </div>
